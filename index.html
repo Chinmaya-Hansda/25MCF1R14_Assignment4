@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+
+<html lang ="en"
+
+<html>
+
+	<head>
+		<title>Registration form</title>
+		<style>
+			h2,h3{
+				text-align:center;
+			}
+			table{
+				margin:0 auto;
+				width:38%;
+			}
+
+			th{
+				background-color:#f2f2f2;
+				border:2px solid black;
+			}
+			td{
+				border:2px solid black;
+			
+			}<!--
+			iframe{
+			margin:0 auto;
+		
+			}-->
+
+		</style>
+		
+	</head>
+	
+	<body>
+		<h2>Registration Form</h2>
+		<table border="3px solid" cellpadding="4px"  >
+			<form method="POST">
+				<tr > 
+					<th colspan="4" rowspan="1" > <b>Personal Details</b></th>
+				</tr>
+				
+				<tr>
+					<td>
+						<label for="first_name" >First Name*</label>
+						
+					</td>
+					<td>
+						<input type="text" id="first_name">
+					</td>
+	
+				</tr>				
+				<tr>
+					<td>
+						<label for="last_name" >Last Name*</label>
+
+					</td>
+					<td><input type="text" id="last_name">
+					</td>
+				</tr>
+				
+				<tr>
+					<td>
+						<label for="email" >Email*</label>
+						
+					</td>
+					<td>
+					<input type="email" id="last_name">
+					</td>
+				</tr>
+				
+				<tr>
+					<td>
+						<label for="phone_no." >Phone Number*</label>
+						
+					</td>
+					<td><input type="number"  minlength="10" maxlength="10" id="phone_no">
+					</td>
+				</tr>
+				
+				
+				<tr  >
+					<th colspan="4"><b>Account Details</b></th>
+				</tr>
+				
+
+				<tr>
+					<td>
+						<label for="username" >User Name*</label>
+						
+					</td>
+					<td>
+						<input type="text" id="username" minlength="5" maxlength="15">
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<label for="password1" >Password*</label>
+						
+					</td>
+					<td>
+						<input type="password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[^a-zA-Z0-9]).{8,}"  id="password1">
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						<label for="password2" >Confirm Password:*</label>
+						
+					</td>
+					<td>
+						<input type="password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[^a-zA-Z0-9]).{8,}"  id="password2">
+					</td>
+				</tr>
+				
+				
+				<tr>
+					<th  colspan="4"><b>Address</b></th>
+				</tr>
+				
+				<tr>
+					<td>
+						<label for="address1" >Address Line1*</label>
+						
+					</td>
+					<td>
+						<input type="text" id="address1">
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						<label for="address2" >Address Line2</label>
+						
+					</td>
+					<td>
+						<input type="text" id="address2">
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						<label for="city" >City*</label>
+						
+					</td>
+					<td>
+						<input type="text" id="city">
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<label for="state" >State:*</label>
+						
+					</td>
+					<td>
+						<select>
+							<option>Odisha</option>
+							<option selected >Telangana</option>
+							<option>Madhya Pradesh</option>
+							
+						</select>
+					</td>
+				</tr>
+				
+				<tr>
+					<td>
+						<label for="zipcode" >ZIP Code:*</label>
+						
+					</td>
+					<td>
+						<input type="number"  id="zipcode">
+					</td>
+				</tr>
+				
+				<tr>
+					<th  colspan="4"><b>Preferences</b></th>
+				</tr>
+
+				<tr>
+					<td>
+						<label for="gender" name="gender" >Gender*</label>
+						
+					</td>
+					<td>
+						<input type="radio" name="gender" value="male">Male
+						<input type="radio" name="gender" value="female" >Female
+						<input type="radio" name="gender" value="others" >Others						
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						<label for="newsletter" >Subscribe Newsletter:</label>
+						
+					</td>
+					<td>
+						<input type="checkbox" id="newsletter">
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						<label for="bio" >Short Bio:</label>
+						
+					</td>
+					<td >
+						<textarea rows="4" cols="48	" >Tell us about yourself</textarea>
+					</td>
+				</tr>
+				
+				<tr>
+					<td colspan="4" style="text-align:center;"	>
+						<input type="checkbox" value="yes" required>
+						I agree to the terms and conditions*
+					</td>
+				</tr>
+
+				<tr>
+					<td colspan="4" style="text-align:center;"	>
+						<input type="submit" value="Register">
+						<input type="reset" value="Reset">
+					</td>
+				</tr>
+				
+				
+				
+				
+				
+
+				
+
+			
+				
+				
+			</form>
+		</table>
+		
+		<hr>
+
+		<h2>Terms and Conditions</h2>
+		
+		<center><iframe height="150px"  width="38%" srcdoc="
+
+
+			<p><b>Terms and Conditions</b></p>
+                        <p>Welcome to our registration portal. By registering, you agree to the following terms 
+                        and conditions:</p>
+                        
+                        <ul>
+                                <li>You must provide accurate and complete inforamation.</li>
+                                <li>Your password must kept confidential.</li>
+                                <li>We reserve the right to cancel account that violate our policies.</li>
+                                <li>All data is processed according to our privacy policy.</li>
+                                <li>Use the form responsibly</li>
+                        </ul>"
+			></iframe></center>
+		
+	</body>
+</html>
+						
